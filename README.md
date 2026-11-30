@@ -9,5 +9,7 @@ Entry for the make.fun bounty [u-kiencx-one-line-language-roast-2f3f1500](https:
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python3 main.py
 ```
+
+Writes a single roast line to `/output/entry.txt`.
