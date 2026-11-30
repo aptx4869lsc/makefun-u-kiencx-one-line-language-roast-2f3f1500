@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "Python: the only language where 'it works on my machine' is a deployment strategy."
+LINE = "JavaScript: the only language where 'undefined is not a function' is a design philosophy."
 
 
 def main():
