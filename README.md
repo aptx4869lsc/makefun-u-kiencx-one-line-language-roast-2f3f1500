@@ -9,7 +9,3 @@ python3 main.py
 ```
 
 Writes one roast line to `/output/entry.txt`.
-
-## License
-
-MIT, see [LICENSE](LICENSE).
