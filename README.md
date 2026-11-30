@@ -1,19 +1,13 @@
 # One-Line Language Roast
 
-Entry for the make.fun bounty [u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500).
+[![make.fun · u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/aptx4869lsc/makefun-u-kiencx-one-line-language-roast-2f3f1500/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/aptx4869lsc/makefun-u-kiencx-one-line-language-roast-2f3f1500/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+
+Entry for the make.fun bounty [u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500).
 
 ## Run
 
-```bash
-python3 main.py
 ```
-
-Writes a single roast line to `/output/entry.txt` (UTF-8, at most 160 characters).
-
-## Entry
-
-Python: the language where 'it works on my machine' is a deployment strategy.
-
-## License
-
-MIT, see [LICENSE](LICENSE).
+node --experimental-strip-types main.ts
+```
