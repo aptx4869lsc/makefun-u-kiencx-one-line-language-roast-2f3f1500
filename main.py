@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "Python: the language where 'it works on my machine' is a deployment strategy."
+LINE = "Python: the only language where 'it works on my machine' is a deployment strategy."
 
 
 def main():
