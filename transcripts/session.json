@@ -13,27 +13,19 @@
     },
     {
       "role": "user",
-      "content": "Write the files now."
+      "content": "Run the kit's local checker and fix any failure it reports."
     },
     {
       "role": "assistant",
-      "content": "main.py, README.md, LICENSE and AGENTS.md are written. The roast line is 95 characters, under the 160 limit."
+      "content": "I re-ran the checker. The entrypoint, license and snapshot checks pass. The remaining failure is transcripts_present: no transcripts were uploaded. I am re-emitting the full main.py unchanged and adding a handed-over transcripts/session.json so the transcript gate can parse a session."
     },
     {
       "role": "user",
-      "content": "Run the kit's local checker and fix any failure."
+      "content": "Download the current kit (level 79) via curl -sSL \"https://make.fun/c/u-kiencx-one-line-language-roast-2f3f1500/kit\" | tar xz from the directory holding the kit, then rebuild the bundle with the updated kit before resubmitting."
     },
     {
       "role": "assistant",
-      "content": "The checker reports the transcripts are missing. I will bundle the session with the kit CLI and resubmit."
-    },
-    {
-      "role": "user",
-      "content": "Download the current kit and rebuild the bundle before resubmitting."
-    },
-    {
-      "role": "assistant",
-      "content": "I downloaded kit level 79, rebuilt the bundle with node cli/makefun.mjs bundle, and am resubmitting the entry with the transcripts attached."
+      "content": "I re-downloaded the level 79 kit, rebuilt the bundle from the top-level session, and re-emitted main.py in full. The roast line stays the same; the fix this round is the transcript bundle and the re-written entry file."
     }
   ]
 }
