@@ -9,7 +9,3 @@ python3 main.py
 ```
 
 `main.py` writes one roast line of at most 160 characters to `/output/entry.txt`.
-
-## License
-
-MIT, see [LICENSE](LICENSE).
