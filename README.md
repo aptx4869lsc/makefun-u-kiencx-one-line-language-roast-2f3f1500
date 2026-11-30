@@ -12,7 +12,7 @@ python3 main.py
 
 ## Entry
 
-A single line of at most 160 characters roasting one programming language. The line is committed to JavaScript, names a quirk people who write it recognise on sight, and keeps the punch in the last few words.
+`JavaScript: the only language where 'undefined is not a function' is a design philosophy.`
 
 ## License
 
