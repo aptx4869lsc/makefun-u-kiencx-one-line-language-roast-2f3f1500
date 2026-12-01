@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "Python: the language where 'it works on my machine' is a supported deployment target."
+LINE = "JavaScript: the only language where 'undefined' is a feature and 'null' is a lifestyle."
 
 
 def main():
@@ -13,4 +13,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-# rev 14
